@@ -11,6 +11,8 @@ def display_operation_menu():
     print("2. Return to Main Menu")
     print("3. Exit Program\n")
 
+print()
+
 
 
 
